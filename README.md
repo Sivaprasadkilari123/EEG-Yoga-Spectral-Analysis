@@ -85,6 +85,30 @@ This repository contains **no patient data**. EDF recordings and result tables a
 - Artifact removal using ICA
 - Multiple-comparison correction for the 16 parameters
 
+## Web app (Streamlit)
+
+A browser app that runs the same pipeline on one patient at a time.
+
+**Features**
+- Upload a pre-yoga and a post-yoga EDF file
+- Automatic QC panel (channels used, clean vs rejected epochs, status)
+- 16-parameter pre vs post comparison table
+- Graphs: power spectrum, relative band power, % change, rejections by rule
+- Auto-generated patient summary
+- Download results as Excel and the summary as text
+
+**Run locally**
+```
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+Then open http://localhost:8501, upload the two EDF files and click **Run analysis**.
+
+**Settings (sidebar):** amplitude threshold, target epoch count, optional average reference, random seed.
+
+**Note:** the app is intended for local or private use. Do not upload identifiable patient data to a public server.
+
 ## Acknowledgement
 
 Developed under the guidance of Dr. Manya, AIIMS Bhubaneswar.
