@@ -1,0 +1,10 @@
+*.edf
+*.bdf
+*.xlsx
+*.csv
+raw_data/
+output/
+test_patient/
+patient_summaries/
+__pycache__/
+.ipynb_checkpoints/
