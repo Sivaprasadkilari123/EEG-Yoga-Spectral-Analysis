@@ -92,9 +92,6 @@ Developed under the guidance of Dr. Manya, AIIMS Bhubaneswar.
 
 ## Author
 
-Kilari Siva Prasad
-sivaprasadkilari333@gmail.com
-
 **Kilari Siva Prasad**
 B.Tech ECE, MANIT Bhopal
-[LinkedIn link] | [Email]
+sivaprasadkilari333@gmail.com
