@@ -2,7 +2,6 @@
 
 A Python pipeline for resting-state EEG analysis, developed in collaboration with **AIIMS Bhubaneswar**. It compares brain activity before and after a yoga intervention in patients with Mild Cognitive Impairment (MCI) or mild dementia.
 
-[Open in Colab badge will appear here if you ticked "Include a link to Colab"]
 
 ## Background
 
